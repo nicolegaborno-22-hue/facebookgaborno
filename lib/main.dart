@@ -1,4 +1,5 @@
-import 'package:facebook/pages/newsfeed.dart';
+
+import 'package:facebook/pages/notification.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
         
         colorScheme: ColorScheme.fromSeed(seedColor: Color.fromARGB(255, 103, 58, 183)),
       ),
-      home: Newsfeed() ,
+      home: NotificationPage(),
     );
   }
 }
